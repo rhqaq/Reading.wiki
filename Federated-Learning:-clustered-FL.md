@@ -12,6 +12,30 @@ Luxin Cai, Naiyue Chen, Yuanzhouhan Cao, Jiahuan He, and Yidong Li. 2023. FedCE:
 <img width="582" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/7f546422-5a0d-4f6e-a5a1-f9f030478a1d">
 
 and use the historical changeable loss matrix as the **distributions feature** and called the idea of client-cluster interaction as **clustering ensemble**.
-It consider the minimal cluster model loss to decide the main cluster type.
+It considers the minimal cluster model loss to decide the main cluster type.
 <img width="212" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/bb225601-6cc1-485d-a9e7-51b43aed9899">
+
+Interestingly, it use the several bath losses to calculate the similarity between the main type and other types.
+<img width="580" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/9e17413c-af89-4af5-b4f9-188afe56815d">
+Then calculate the historical association values (to avoid initial bias)
+<img width="588" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/eea6f29b-96eb-48ed-bba2-ab690d3cf376">
+
+to get the importance score.  
+<img width="576" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/b447b8fe-cb9d-4bd7-873e-86617aac9ce2">
+
+To determine the the number of distributions in clients, the paper calculates a metric for all cluster type to the main type and the type with small metric is one of the types in the client data.
+<img width="583" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/17a00595-ba66-4e1e-a9ad-c7c66c852359">
+
+In each round, the client local model is initial by:
+<img width="579" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/bae4ef10-cefd-4c4d-aa11-9144d2796716">
+and is trained by the loss functions:
+
+<img width="587" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/b9634c18-14c0-44aa-9719-205859b64a87">
+
+*(_Experiments:_)* Create three scenarios datasets by rotation or uppercase and lowercase.
+
+*(_Conclusion:_)* 
+
+
+
  
