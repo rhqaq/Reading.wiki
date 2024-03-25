@@ -11,4 +11,7 @@ Luxin Cai, Naiyue Chen, Yuanzhouhan Cao, Jiahuan He, and Yidong Li. 2023. FedCE:
 1)Initial $M$ cluster models and broadcast to $N$ clients. Calculating the losses of all cluster models for clients and get the $MXN$ matrix
 <img width="582" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/7f546422-5a0d-4f6e-a5a1-f9f030478a1d">
 
-use the historial changable loss matrix as the **distributions feature** and called the idea of client-cluster interaction as **clustering ensemble**.
+and use the historical changeable loss matrix as the **distributions feature** and called the idea of client-cluster interaction as **clustering ensemble**.
+It consider the minimal cluster model loss to decide the main cluster type.
+<img width="212" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/bb225601-6cc1-485d-a9e7-51b43aed9899">
+ 
