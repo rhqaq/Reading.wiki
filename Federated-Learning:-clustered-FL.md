@@ -8,5 +8,6 @@ Luxin Cai, Naiyue Chen, Yuanzhouhan Cao, Jiahuan He, and Yidong Li. 2023. FedCE:
 *(_Method:_)*
 <img width="1222" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/63991acc-f977-49a2-b7b3-54ced4cb3c39">
 **a. Feature extraction of mixture distributions(main contribution):**
-1)Initial $M$ cluster models and broadcast to $N$ clients. Calculating the losses of all cluster models for clients and get the $MxN$ matrix
+1)Initial $M$ cluster models and broadcast to $N$ clients. Calculating the losses of all cluster models for clients and get the $MXN$ matrix
 <img width="582" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/7f546422-5a0d-4f6e-a5a1-f9f030478a1d">
+use the historial changable loss matrix as the **distributions feature** and called the idea of client-cluster interaction as **clustering ensemble**.
