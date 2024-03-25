@@ -38,6 +38,8 @@ and is trained by the loss functions:
 *(_Experiments:_)* Create three scenarios datasets by rotation or uppercase and lowercase.
 
 *(_Conclusion:_)* 
+Strengths：1）using the losses of each batch to make the feature of distribution. 2) using the similarity between the losses to decide the number of distributions in each client.
+Weaknesses: 1) experiments'dataset only contain three distributions. 2)assuming the distributions in one client should be same. 3)Although it can decide the number of distribution, the method still need to assume the all number distribution in all clients as a constant， which is limitated for continue learning. 
 
 
 
