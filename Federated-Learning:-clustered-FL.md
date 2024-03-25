@@ -1,5 +1,7 @@
 ### {23_MM_FedCE_Cai_BJTU} 
 Luxin Cai, Naiyue Chen, Yuanzhouhan Cao, Jiahuan He, and Yidong Li. 2023. FedCE: Personalized Federated Learning Method based on Clustering Ensembles. In Proceedings of the 31st ACM International Conference on Multimedia (MM '23). 
 
-*(_Introduction_)*FL has Non-IID problems. The current methods lack fine-grained model adjustment ability and require a fixed number of clusters to be associated with clients, which may lead to biased evaluations of similarity for clients with complex data distributions.
+*(_Introduction:_)* FL has Non-IID problems. The current methods lack fine-grained model adjustment ability and require a fixed number of clusters to be associated with clients, which may lead to biased evaluations of similarity for clients with complex data distributions.
+
+*(_Problem Defination:_)* Considering a more complex and realistic scenario that each client contains data that has different number of distributions. For example: Client A has distribution p_1 and p_2, Client B has distribution p_3, p_4 and p_5.
 
