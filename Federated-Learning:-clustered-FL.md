@@ -7,6 +7,7 @@ Luxin Cai, Naiyue Chen, Yuanzhouhan Cao, Jiahuan He, and Yidong Li. 2023. FedCE:
 
 *(_Method:_)*
 <img width="1222" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/63991acc-f977-49a2-b7b3-54ced4cb3c39">
+
 **a. Feature extraction of mixture distributions(main contribution):**
 1)Initial $M$ cluster models and broadcast to $N$ clients. Calculating the losses of all cluster models for clients and get the $MXN$ matrix
 <img width="582" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/7f546422-5a0d-4f6e-a5a1-f9f030478a1d">
@@ -17,6 +18,7 @@ It considers the minimal cluster model loss to decide the main cluster type.
 
 Interestingly, it use the several bath losses to calculate the similarity between the main type and other types.
 <img width="580" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/9e17413c-af89-4af5-b4f9-188afe56815d">
+
 Then calculate the historical association values (to avoid initial bias)
 <img width="588" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/eea6f29b-96eb-48ed-bba2-ab690d3cf376">
 
@@ -28,6 +30,7 @@ To determine the the number of distributions in clients, the paper calculates a 
 
 In each round, the client local model is initial by:
 <img width="579" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/bae4ef10-cefd-4c4d-aa11-9144d2796716">
+
 and is trained by the loss functions:
 
 <img width="587" alt="image" src="https://github.com/rhqaq/Reading/assets/52590073/b9634c18-14c0-44aa-9719-205859b64a87">
